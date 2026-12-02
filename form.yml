@@ -4,6 +4,7 @@ cluster:
   - "gizmo"
 form:
   - auto_accounts
+  - num_cores
   - num_days
   - working_dir
   - version
@@ -16,6 +17,16 @@ attributes:
       min: 1
       max: 7
       step: 1
+  num_cores:
+    widget: "number_field"
+    label: "Number of cores"
+    value: 2
+    help: |
+      Number of cores to run Code Server with. The default is 2.
+    min: 1
+    max: 36
+    step: 1
+    id: 'num_cores'
   want_gpu:
     widget: "check_box"
     label: "Request a GPU"
