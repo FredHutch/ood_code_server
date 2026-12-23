@@ -67,7 +67,6 @@ apptainer run <%= nv %> \
     --env PASSWORD=$PASSWORD \
     --bind /fh/fast:/fh/fast \
     --bind /fh/working:/fh/working \
-    --bind /fh/secure:/fh/secure \
     --bind /hpc/temp:/hpc/temp \
     https://sif-registry.fredhutch.org/code-server-with-cuda.sif \
     /usr/local/code-server/bin/code-server \
