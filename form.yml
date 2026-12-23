@@ -1,7 +1,7 @@
 
 ---
 cluster:
-  - "gizmo"
+  - "chorus"
 form:
   - auto_accounts
   - num_cores
